@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit secrets)
+.env*
+!.env.example
+!.env.test.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Build / output
+dist/
+build/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor (uncomment if you do not want these in the repo)
+# .vscode/
+# .idea/
+
+# Prisma (client is generated in node_modules; keep migrations in git)
+# Uncomment if you ever generate a local Prisma binary cache you want excluded:
+# node_modules/.cache/
+
+# Optional tooling
+.eslintcache
