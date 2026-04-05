@@ -1,6 +1,6 @@
 <div align="center">
 
-# FinanceDesk
+# ✨ FinanceDesk ✨
 
 ### Finance operations API · backend service
 
